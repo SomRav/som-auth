@@ -1,0 +1,16 @@
+2025-09-18 18:44:06 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 18:44:06 [INFO]: Creating session for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 18:44:07 [INFO]: Signing tokens for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 18:44:07 [INFO]: Login successful for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 18:49:47 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 18:49:48 [INFO]: 2FA required for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 19:10:00 [INFO]: Server listening on port 8000 in development
+2025-09-18 19:10:02 [INFO]: Connected to Mongo database
+2025-09-18 19:22:00 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 19:22:00 [INFO]: 2FA required for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 19:38:58 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 19:38:59 [INFO]: 2FA required for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 19:43:46 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 19:43:47 [INFO]: 2FA required for user ID: 68cc055d8476bf4eda5a99c9
+2025-09-18 19:50:19 [INFO]: Login attempt for email: somrav.code@gmail.com
+2025-09-18 19:50:19 [INFO]: 2FA required for user ID: 68cc055d8476bf4eda5a99c9
